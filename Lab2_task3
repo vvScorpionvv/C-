@@ -1,0 +1,19 @@
+#include <iostream>
+#include <cmath>
+
+int main() {
+    double a, b;
+    std::cout << "Введите боковую сторону (a) и основание (b) равнобедренного треугольника: ";
+    std::cin >> a >> b;
+
+    if (a <= 0 || b <= 0 || 2 * a <= b) {
+        std::cout << "Ошибка: треугольник с такими сторонами не существует." << std::endl;
+        return 1;
+    }
+
+    double R = (a * a) / std::sqrt(4 * a * a - b * b);
+
+    std::cout << "Радиус описанной окружности R = " << R << std::endl;
+
+    return 0;
+}
