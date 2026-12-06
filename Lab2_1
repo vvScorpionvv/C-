@@ -1,0 +1,21 @@
+#include <iostream>
+#include <cmath>
+
+int main() {
+    double a, b;
+    std::cout << "Введите a и b: ";
+    std::cin >> a >> b;
+
+    if (b == 0) {
+        std::cout << "Ошибка: деление на ноль (b не может быть равно 0)." << std::endl;
+        return 1;
+    }
+
+    double numerator = std::pow(a - b, 2) - (std::pow(a, 2) - 2 * a * b);
+    double denominator = std::pow(b, 2);
+    double result = numerator / denominator;
+
+    std::cout << "Результат выражения: " << result << std::endl;
+
+    return 0;
+}
