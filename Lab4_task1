@@ -1,0 +1,15 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    int A;
+    cout << "Введіть число A: ";
+    cin >> A;
+
+    if (A >= 0 || A % 2 != 0) {
+        cout << "Умова виконується: число є невід’ємним або непарним." << endl;
+    } else {
+        cout << "Умова не виконується (число від'ємне і парне)." << endl;
+    }
+    return 0;
+}
